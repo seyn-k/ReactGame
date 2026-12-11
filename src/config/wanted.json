@@ -1,0 +1,46 @@
+{
+  "levelThresholds": [0, 80, 220, 400],
+  "maxHeat": 550,
+  "crimeHeat": {
+    "pedestrian_hit": 115,
+    "vehicle_collision": 75,
+    "reckless_driving": 55,
+    "police_ram": 150
+  },
+  "witness": {
+    "pedestrianSightRange": 34,
+    "reportDelaySeconds": 1.4,
+    "cameraScanInterval": 0.25
+  },
+  "decay": {
+    "baseRatePerSecond": 14,
+    "disguiseMultiplier": 2.6,
+    "sightGraceSeconds": 3.0
+  },
+  "police": {
+    "unitsPerLevel": [0, 1, 2, 4],
+    "sightRange": 48,
+    "disguisedSightRange": 16,
+    "bustRadius": 5.5,
+    "bustMaxSpeedMs": 2.8,
+    "bustDurationSeconds": 3.0
+  },
+  "clothingColors": ["#1c2541", "#b91c1c", "#0f766e", "#6d28d9", "#d97706"],
+  "outfitBooths": [
+    { "id": "booth_dt_alley", "x": -62.0, "z": -16.0, "label": "Downtown Alley Locker" },
+    { "id": "booth_beach", "x": 156.0, "z": 12.0, "label": "Beach Boardwalk Locker" },
+    { "id": "booth_docks", "x": -106.0, "z": 150.0, "label": "Docks Gear Locker" }
+  ],
+  "cameras": [
+    { "id": "cam_dt_main_1", "x": -29.0, "z": -42.0, "yaw": 2.35, "range": 38, "fovDeg": 85 },
+    { "id": "cam_dt_main_2", "x": -11.0, "z": -125.0, "yaw": -2.35, "range": 38, "fovDeg": 85 },
+    { "id": "cam_dt_clinic", "x": -29.5, "z": 28.0, "yaw": -0.78, "range": 36, "fovDeg": 85 },
+    { "id": "cam_dt_west", "x": -114.0, "z": -42.0, "yaw": 0.78, "range": 36, "fovDeg": 85 },
+    { "id": "cam_dt_east", "x": 49.0, "z": -42.0, "yaw": -0.78, "range": 36, "fovDeg": 85 },
+    { "id": "cam_beach_1", "x": 118.0, "z": -42.0, "yaw": 0.78, "range": 36, "fovDeg": 85 },
+    { "id": "cam_beach_2", "x": 132.0, "z": 38.0, "yaw": -2.35, "range": 36, "fovDeg": 85 },
+    { "id": "cam_docks_freight", "x": -29.0, "z": 101.0, "yaw": 2.35, "range": 40, "fovDeg": 90 },
+    { "id": "cam_docks_west", "x": -114.0, "z": 119.0, "yaw": -0.78, "range": 38, "fovDeg": 85 },
+    { "id": "cam_docks_pier", "x": -29.0, "z": 182.0, "yaw": -2.35, "range": 38, "fovDeg": 85 }
+  ]
+}
